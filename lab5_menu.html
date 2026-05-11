@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 5 Menu</title>
+    <style>
+        .horizontal-menu{
+            list-style: none;
+            padding: 0;
+            display: flex;
+        }
+        .horizontal-menu li{
+            margin: 0;
+            padding: 10px;
+            background-color:aquamarine ;
+            transition: background-color 0.3s ease-in-out;
+        }
+        .horizontal-menu li a{
+            text-decoration: none;
+        }
+        .horizontal-menu li:hover{
+            background-color: #f39c12;
+            border-radius: 5px;
+        }
+        .horizontal-menu li a:hover{
+            font-weight: bold;
+            color: white;
+        }
+        .vertical-menu{
+            width: 200px;
+            list-style: none;
+            padding: 0;
+        }
+        .vertical-menu li{
+            text-decoration: none;
+            background-color: lightblue;
+            margin: 1px;
+            padding: 10px;
+        }
+        .vertical-menu li:hover{
+            background-color: rgb(10, 115, 253);
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <ul class="horizontal-menu">
+            <li><a href ="">Trang chủ</a></li>
+            <li><a href ="">Giới thiệu</a></li>
+            <li><a href ="">Sản phẩm</a></li>
+            <li><a href ="">Dịch vụ</a></li>
+            <li><a href ="">Liên hệ</a></li>
+        </ul>
+    </div>
+    <div>
+        <ul class="vertical-menu">
+            <li><a href ="">Trang chủ</a></li>
+            <li><a href ="">Giới thiệu</a></li>
+            <li><a href ="">Sản phẩm</a></li>
+            <li><a href ="">Dịch vụ</a></li>
+            <li><a href ="">Liên hệ</a></li>
+        </ul>
+    </div>
+</body>
+</html>

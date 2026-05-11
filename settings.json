@@ -1,0 +1,10 @@
+{
+    "workbench.colorTheme": "Default Dark Morden",
+    "workbench.iconTheme":"material-icon-theme",
+    "files.autoSave": "afterDelay",
+    "liveSassCompile.settings.formats": [
+        {
+            "format":"expa"
+        }
+    ]
+}
